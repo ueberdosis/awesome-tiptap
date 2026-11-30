@@ -154,6 +154,7 @@ A headless, framework-agnostic, and extensible rich text editor based on [ProseM
 - [Instatic](https://github.com/CoreBunch/Instatic) - Self-hosted visual CMS by [@CoreBunch](https://github.com/CoreBunch)
 - [KaTeX Block by Halo](https://github.com/halo-sigs/plugin-katex) - Adds KaTeX support by [@halo-sigs](https://github.com/halo-sigs)
 - [linked](https://github.com/lostdesign/linked) - Journal app by [@lostdesign](https://github.com/lostdesign)
+- [Lydie](https://github.com/lydiehq/lydie) - Open-source writing app for a folder of Markdown files, with Notion-style blocks and databases by [@lydiehq](https://github.com/lydiehq)
 - [Magic Resume](https://github.com/JOYCEQL/magic-resume) - Open-source AI resume editor by [@JOYCEQL](https://github.com/JOYCEQL)
 - [Maho](https://github.com/MahoCommerce/maho) - E-commerce platform by [@MahoCommerce](https://github.com/MahoCommerce)
 - [Maily](https://maily.to/) by [@arikchakma](https://github.com/arikchakma)

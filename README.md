@@ -17,6 +17,7 @@ A headless, framework-agnostic, and extensible rich text editor based on [ProseM
 - [@tiptap-codeless/extension-code-block-pro](https://www.npmjs.com/package/@tiptap-codeless/extension-code-block-pro) by [@namelesserlx](https://github.com/namelesserlx)
 - [@tiptap-codeless/extension-drag-handle](https://www.npmjs.com/package/@tiptap-codeless/extension-drag-handle) by [@namelesserlx](https://github.com/namelesserlx)
 - [@tiptap-codeless/extension-file-upload](https://www.npmjs.com/package/@tiptap-codeless/extension-file-upload) by [@namelesserlx](https://github.com/namelesserlx)
+- [Knovum](https://github.com/madebyzan/knovum) - Local-first AI knowledge workspace where the Tiptap editor sits on an infinite canvas beside PDFs, recordings and cited AI answers by [@madebyzan](https://github.com/madebyzan)
 - [Official list of community extensions](https://github.com/ueberdosis/tiptap/issues/819)
 - [tiptap-comment-extension](https://github.com/sereneinserenade/tiptap-comment-extension) by [@sereneinserenade](https://github.com/sereneinserenade)
 - [tiptap-comments](https://www.npmjs.com/package/@rcode-link/tiptap-comments) by [@radans](https://github.com/radans)

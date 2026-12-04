@@ -153,6 +153,7 @@ A headless, framework-agnostic, and extensible rich text editor based on [ProseM
 - [Idea Forge](https://github.com/chenxiaoyao6228/idea-forge) - Notion-like collaborative document platform with AI capabilities by [@chenxiaoyao6228](https://github.com/chenxiaoyao6228)
 - [Instatic](https://github.com/CoreBunch/Instatic) - Self-hosted visual CMS by [@CoreBunch](https://github.com/CoreBunch)
 - [KaTeX Block by Halo](https://github.com/halo-sigs/plugin-katex) - Adds KaTeX support by [@halo-sigs](https://github.com/halo-sigs)
+- [Knovum](https://github.com/madebyzan/knovum) - Local-first AI knowledge workspace where the Tiptap editor sits on an infinite canvas beside PDFs, recordings and cited AI answers by [@madebyzan](https://github.com/madebyzan)
 - [linked](https://github.com/lostdesign/linked) - Journal app by [@lostdesign](https://github.com/lostdesign)
 - [Magic Resume](https://github.com/JOYCEQL/magic-resume) - Open-source AI resume editor by [@JOYCEQL](https://github.com/JOYCEQL)
 - [Maho](https://github.com/MahoCommerce/maho) - E-commerce platform by [@MahoCommerce](https://github.com/MahoCommerce)

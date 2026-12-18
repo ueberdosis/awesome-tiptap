@@ -15,6 +15,7 @@ A headless, framework-agnostic, and extensible rich text editor based on [ProseM
 - [@docs.plus/extension-inline-code](https://www.npmjs.com/package/@docs.plus/extension-inline-code) by [@docs-plus](https://github.com/docs-plus)
 - [@docs.plus/extension-mermaid](https://www.npmjs.com/package/@docs.plus/extension-mermaid) by [@docs-plus](https://github.com/docs-plus)
 - [@docs.plus/extension-placeholder](https://www.npmjs.com/package/@docs.plus/extension-placeholder) by [@docs-plus](https://github.com/docs-plus)
+- [@quietmark/tiptap](https://www.npmjs.com/package/@quietmark/tiptap) by [@MaxMB15](https://github.com/MaxMB15)
 - [@tiptap-codeless/extension-code-block-pro](https://www.npmjs.com/package/@tiptap-codeless/extension-code-block-pro) by [@namelesserlx](https://github.com/namelesserlx)
 - [@tiptap-codeless/extension-drag-handle](https://www.npmjs.com/package/@tiptap-codeless/extension-drag-handle) by [@namelesserlx](https://github.com/namelesserlx)
 - [@tiptap-codeless/extension-file-upload](https://www.npmjs.com/package/@tiptap-codeless/extension-file-upload) by [@namelesserlx](https://github.com/namelesserlx)

@@ -67,7 +67,7 @@ A headless, framework-agnostic, and extensible rich text editor based on [ProseM
 ## React
 
 - [BlockNote](https://github.com/TypeCellOS/BlockNote) - Block-based React rich text editor built on ProseMirror and Tiptap by [@TypeCellOS](https://github.com/TypeCellOS)
-- [CleanSheet](https://github.com/vedadtaranin/cleansheet-toolbar) - React editor with a floating formatting toolbar, collapsible headings and an inline file manager by [@vedadtaranin](https://github.com/vedadtaranin)
+- [CleanSheet](https://github.com/vedadtaranin/cleansheet-editor) - React editor with a floating formatting toolbar, collapsible headings and an inline file manager by [@vedadtaranin](https://github.com/vedadtaranin)
 - [editorcn](https://github.com/shadcn-labs/editorcn) - Composable toolbar and block editor components for React, distributed via the shadcn registry by [@shadcn-labs](https://github.com/shadcn-labs)
 - [Mantine Tiptap](https://github.com/mantinedev/mantine/tree/master/packages/%40mantine/tiptap) - Tiptap-based rich text editor component for Mantine by [@mantinedev](https://github.com/mantinedev)
 - [minimal-tiptap](https://github.com/Aslam97/minimal-tiptap) by [@Aslam97](https://github.com/Aslam97)

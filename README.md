@@ -20,6 +20,7 @@ A headless, framework-agnostic, and extensible rich text editor based on [ProseM
 - [@tiptap-codeless/extension-drag-handle](https://www.npmjs.com/package/@tiptap-codeless/extension-drag-handle) by [@namelesserlx](https://github.com/namelesserlx)
 - [@tiptap-codeless/extension-file-upload](https://www.npmjs.com/package/@tiptap-codeless/extension-file-upload) by [@namelesserlx](https://github.com/namelesserlx)
 - [Official list of community extensions](https://github.com/ueberdosis/tiptap/issues/819)
+- [tiptap-asciidoc](https://github.com/huber-and/tiptap-asciidoc) by [@huber-and](https://github.com/huber-and)
 - [tiptap-comment-extension](https://github.com/sereneinserenade/tiptap-comment-extension) by [@sereneinserenade](https://github.com/sereneinserenade)
 - [tiptap-comments](https://www.npmjs.com/package/@rcode-link/tiptap-comments) by [@radans](https://github.com/radans)
 - [tiptap-drawio-extension](https://github.com/radans/tiptap-drawio-extension) by [@radans](https://github.com/radans)

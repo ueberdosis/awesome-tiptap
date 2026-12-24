@@ -211,6 +211,7 @@ A headless, framework-agnostic, and extensible rich text editor based on [ProseM
 - [mymind](https://mymind.com)
 - [OnePile](https://onepile.app) by [@holtwick](https://github.com/holtwick)
 - [PentestPad](https://pentestpad.com)
+- [Plandalf](https://plandalf.com)
 - [Primo](https://primo.so)
 - [Product Hunt](https://www.producthunt.com)
 - [Statamic](https://statamic.com)

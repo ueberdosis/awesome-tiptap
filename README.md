@@ -37,6 +37,7 @@ A headless, framework-agnostic, and extensible rich text editor based on [ProseM
 - [tiptap-extension-upload-image](https://github.com/carlosvaldesweb/tiptap-extension-upload-image) by [@carlosvaldesweb](https://github.com/carlosvaldesweb)
 - [tiptap-extension-video](https://github.com/sereneinserenade/tiptap-extension-video) by [@sereneinserenade](https://github.com/sereneinserenade)
 - [tiptap-footnotes](https://github.com/buttondown/tiptap-footnotes) by [@buttondown](https://github.com/buttondown)
+- [tiptap-image-editor](https://github.com/founden-bot/snapapp-annotate/tree/main/tiptap) by [@founden-bot](https://github.com/founden-bot)
 - [tiptap-image-resize-and-alignment](https://github.com/harshtalks/tiptap-plugins/tree/main/packages/image-tiptap) by [@harshtalks](https://github.com/harshtalks)
 - [tiptap-languagetool](https://github.com/sereneinserenade/tiptap-languagetool) by [@sereneinserenade](https://github.com/sereneinserenade)
 - [tiptap-markdown](https://github.com/aguingand/tiptap-markdown) by [@aguingand](https://github.com/aguingand)

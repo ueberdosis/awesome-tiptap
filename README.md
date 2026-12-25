@@ -34,6 +34,7 @@ A headless, framework-agnostic, and extensible rich text editor based on [ProseM
 - [tiptap-extension-multi-column](https://github.com/GYHHAHA/prosemirror-columns) by [@GYHHAHA](https://github.com/GYHHAHA)
 - [tiptap-extension-office-paste](https://github.com/Intevation/tiptap-extension-office-paste) by [@Intevation](https://github.com/Intevation)
 - [tiptap-extension-pagination](https://github.com/hugs7/tiptap-extension-pagination) by [@hugs7](https://github.com/hugs7)
+- [tiptap-extension-table-of-contents](https://github.com/bae-sh/tiptap-extension-table-of-contents) by [@bae-sh](https://github.com/bae-sh)
 - [tiptap-extension-upload-image](https://github.com/carlosvaldesweb/tiptap-extension-upload-image) by [@carlosvaldesweb](https://github.com/carlosvaldesweb)
 - [tiptap-extension-video](https://github.com/sereneinserenade/tiptap-extension-video) by [@sereneinserenade](https://github.com/sereneinserenade)
 - [tiptap-footnotes](https://github.com/buttondown/tiptap-footnotes) by [@buttondown](https://github.com/buttondown)

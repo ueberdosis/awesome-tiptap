@@ -158,6 +158,7 @@ A headless, framework-agnostic, and extensible rich text editor based on [ProseM
 - [Instatic](https://github.com/CoreBunch/Instatic) - Self-hosted visual CMS by [@CoreBunch](https://github.com/CoreBunch)
 - [KaTeX Block by Halo](https://github.com/halo-sigs/plugin-katex) - Adds KaTeX support by [@halo-sigs](https://github.com/halo-sigs)
 - [Knovum](https://github.com/madebyzan/knovum) - Local-first AI knowledge workspace where the Tiptap editor sits on an infinite canvas beside PDFs, recordings and cited AI answers by [@madebyzan](https://github.com/madebyzan)
+- [Leafen Pages](https://github.com/leafen-org/leafen) - Collaborative block editor for notes and team wikis with linked databases by [@leafen-org](https://github.com/leafen-org)
 - [linked](https://github.com/lostdesign/linked) - Journal app by [@lostdesign](https://github.com/lostdesign)
 - [Lydie](https://github.com/lydiehq/lydie) - Open-source writing app for a folder of Markdown files, with Notion-style blocks and databases by [@lydiehq](https://github.com/lydiehq)
 - [Magic Resume](https://github.com/JOYCEQL/magic-resume) - Open-source AI resume editor by [@JOYCEQL](https://github.com/JOYCEQL)
